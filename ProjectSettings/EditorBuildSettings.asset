@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/msft_tutorial2.unity
+    guid: 96982326d25260646a9951f27b473bca
+  - enabled: 1
+    path: Assets/button_beta.unity
+    guid: 202216195d1a38a49af2fc08b69b2be0
+  m_configObjects:
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 6791312ed3ace7945b45917aba60e1b9, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 29448ed54e339b148828563429ffd511, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: d425ad3c3fab98d40873c6d4dc3de38e, type: 2}
