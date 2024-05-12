@@ -1,2 +1,2 @@
-# farmlens
-This repo is for capstone project working with Microsoft Hololens, Unity, Azure, and ML models.
+# FarmLens: Unity
+This is the FarmLens repository for the mixed-reality Unity application.
