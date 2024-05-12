@@ -1,2 +1,2 @@
 # FarmLens: Unity
-This is the FarmLens repository for the mixed-reality Unity application.
+This is the FarmLens repository for the mixed-reality Unity application. This codebase leverages a custom [YOLOv9](https://github.com/WongKinYiu/yolov9) object detection model for strawberry ripeness detection.
