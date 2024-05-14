@@ -8,3 +8,5 @@ Dependencies: <br>
 - Sprite 2D
 - TextMeshPro
   
+[FarmLens-ML repo](https://github.com/juanansaldo/FarmLens-ML)
+[FarmLens-Flask repo](https://github.com/juanansaldo/FarmLens-Flask)
